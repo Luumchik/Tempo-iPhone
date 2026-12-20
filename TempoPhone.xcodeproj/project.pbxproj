@@ -1,0 +1,254 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C0A205B1F059AFC1A81B47B5 /* TempoPhoneApp.swift */ = {isa = PBXBuildFile; fileRef = 430B221A63446C83C7DF78E5; };
+		35A0019BCC3823CD268EF0A5 /* Theme.swift */ = {isa = PBXBuildFile; fileRef = 881453AC5C0212F4F3132131; };
+		45173EE53A95C9A2DF864415 /* PhoneStore.swift */ = {isa = PBXBuildFile; fileRef = 594BB3A0368B924F30FE5B16; };
+		F09284BB5C601F2CE083875E /* Components.swift */ = {isa = PBXBuildFile; fileRef = CEE0D664FE8F96F412EB8903; };
+		7E61EB2107E62087B6B1E9D6 /* Screens.swift */ = {isa = PBXBuildFile; fileRef = 3F3E4300F21BBEB9CBFF44CE; };
+		D4807EC760A8F44DB4ED6DA2 /* Strings.swift */ = {isa = PBXBuildFile; fileRef = 50283D3E8003A584DFF63129; };
+		9ACB55368299EA5644CBC60F /* Model.swift */ = {isa = PBXBuildFile; fileRef = A45FC383030E525417938043; };
+		9C80F3B59014F3D467F207C7 /* Lang.swift */ = {isa = PBXBuildFile; fileRef = 5486D7589C1F46A934FF6622; };
+		9900FD56F69A65DF16A13E54 /* Translations.swift */ = {isa = PBXBuildFile; fileRef = 8A8FE7C90C7A20B3F3C947D7; };
+		20DDA1EF970C365A16F71374 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = 75046E84DAE53AA83B440071; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		430B221A63446C83C7DF78E5 /* TempoPhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoPhoneApp.swift; sourceTree = "<group>"; };
+		881453AC5C0212F4F3132131 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		594BB3A0368B924F30FE5B16 /* PhoneStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneStore.swift; sourceTree = "<group>"; };
+		CEE0D664FE8F96F412EB8903 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		3F3E4300F21BBEB9CBFF44CE /* Screens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Screens.swift; sourceTree = "<group>"; };
+		50283D3E8003A584DFF63129 /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		A45FC383030E525417938043 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		5486D7589C1F46A934FF6622 /* Lang.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lang.swift; sourceTree = "<group>"; };
+		8A8FE7C90C7A20B3F3C947D7 /* Translations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Translations.swift; sourceTree = "<group>"; };
+		75046E84DAE53AA83B440071 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F5BF48AA40CAD7891EB709FC /* TempoPhone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TempoPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8FD712CB9DF176001FAF75A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4A9E7ECAD1E41B9097B2C9DC = {
+			isa = PBXGroup;
+			children = (
+				F9029FADA4943D72A5210AA0 /* TempoPhone */,
+				FF87AB783B150FC2F9C51044 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F9029FADA4943D72A5210AA0 /* TempoPhone */ = {
+			isa = PBXGroup;
+			children = (
+				430B221A63446C83C7DF78E5 /* TempoPhoneApp.swift */,
+				881453AC5C0212F4F3132131 /* Theme.swift */,
+				594BB3A0368B924F30FE5B16 /* PhoneStore.swift */,
+				CEE0D664FE8F96F412EB8903 /* Components.swift */,
+				3F3E4300F21BBEB9CBFF44CE /* Screens.swift */,
+				50283D3E8003A584DFF63129 /* Strings.swift */,
+				A45FC383030E525417938043 /* Model.swift */,
+				5486D7589C1F46A934FF6622 /* Lang.swift */,
+				8A8FE7C90C7A20B3F3C947D7 /* Translations.swift */,
+				75046E84DAE53AA83B440071 /* Assets.xcassets */,
+			);
+			path = TempoPhone;
+			sourceTree = "<group>";
+		};
+		FF87AB783B150FC2F9C51044 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* TempoPhone.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* TempoPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03733BEC4393505A73612804;
+			buildPhases = (
+				47FB6E1697AB2EF2F3DBAD46 /* Sources */,
+				8FD712CB9DF176001FAF75A5 /* Frameworks */,
+				80AC1B9B294EAEA0EE94013F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TempoPhone;
+			productName = TempoPhone;
+			productReference = F5BF48AA40CAD7891EB709FC;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = D21051CA55C4951578649475;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4A9E7ECAD1E41B9097B2C9DC;
+			productRefGroup = FF87AB783B150FC2F9C51044;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		80AC1B9B294EAEA0EE94013F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20DDA1EF970C365A16F71374 /* Assets.xcassets */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		47FB6E1697AB2EF2F3DBAD46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0A205B1F059AFC1A81B47B5 /* TempoPhoneApp.swift */,
+				35A0019BCC3823CD268EF0A5 /* Theme.swift */,
+				45173EE53A95C9A2DF864415 /* PhoneStore.swift */,
+				F09284BB5C601F2CE083875E /* Components.swift */,
+				7E61EB2107E62087B6B1E9D6 /* Screens.swift */,
+				D4807EC760A8F44DB4ED6DA2 /* Strings.swift */,
+				9ACB55368299EA5644CBC60F /* Model.swift */,
+				9C80F3B59014F3D467F207C7 /* Lang.swift */,
+				9900FD56F69A65DF16A13E54 /* Translations.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		431DBB28CD46C3D829540699 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EE3C69D72997DBC098893883 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CB49DC21BC5B62EE5B7F12C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TempoPhone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B13AF5E8ECEE2022F24DAA90 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Tempo;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TempoPhone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D21051CA55C4951578649475 /* Build configuration list for PBXProject "TempoPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				431DBB28CD46C3D829540699,
+				EE3C69D72997DBC098893883,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		03733BEC4393505A73612804 /* Build configuration list for PBXNativeTarget "TempoPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB49DC21BC5B62EE5B7F12C9,
+				B13AF5E8ECEE2022F24DAA90,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
